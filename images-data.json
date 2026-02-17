@@ -1,0 +1,40 @@
+{
+  "images": [
+    {
+      "src": "img cskia/1.png.png",
+      "alt": "CSKIA Gallery Image 1"
+    },
+    {
+      "src": "img cskia/2.png.png",
+      "alt": "CSKIA Gallery Image 2"
+    },
+    {
+      "src": "img cskia/3.png.png",
+      "alt": "CSKIA Gallery Image 3"
+    },
+    {
+      "src": "img cskia/4.png.png",
+      "alt": "CSKIA Gallery Image 4"
+    },
+    {
+      "src": "img cskia/5.png.png",
+      "alt": "CSKIA Gallery Image 5"
+    },
+    {
+      "src": "img cskia/6.png.png",
+      "alt": "CSKIA Gallery Image 6"
+    },
+    {
+      "src": "img cskia/7.png.png",
+      "alt": "CSKIA Gallery Image 7"
+    },
+    {
+      "src": "img cskia/8.png.png",
+      "alt": "CSKIA Gallery Image 8"
+    },
+    {
+      "src": "img cskia/9.png.png",
+      "alt": "CSKIA Gallery Image 9"
+    }
+  ]
+}

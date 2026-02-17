@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Champion Shotokan Karate Indian Association</title>
+  <meta name="description" content="Discipline, Strength, Honor — Champion Shotokan Karate Indian Association, Whitefield Bangalore. Classes for kids and adults." />
+  <meta name="keywords" content="shotokan karate, martial arts, Bangalore, karate classes, CSKIA India, dojo training" />
+  <meta property="og:title" content="Champion Shotokan Karate Indian Association" />
+  <meta property="og:description" content="Join CSKIA India for world-class Shotokan karate training in Whitefield, Bangalore." />
+  <meta property="og:image" content="https://shotokankarate.in/images/logo.jpg" />
+  <meta property="og:url" content="https://shotokankarate.in" />
+  <meta name="theme-color" content="#8B0000" />
+  
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" as="style" onload="this.rel='stylesheet'" />
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+  </noscript>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <style>
+:root {
+  --bg: #ffffff;
+  --panel: #0f1112;
+  --card: #12181a;
+  --text: #111111;
+  --muted: #7b7b7b;
+  --accent: #8B0000;
+  --accent-2: #b71c1c;
+  --gold: #c79b4b;
+  --radius: 12px;
+  --maxw: 1200px;
+  --glass: rgba(255,255,255,0.03);
+  font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark mode (default) */
+html[data-theme="dark"],
+html {
+  --bg: #000000;
+  --panel: #0f1112;
+  --card: #12181a;
+  --text: #ffffff;
+  --muted: #a0a0a0;
+  --accent: #8B0000;
+  --accent-2: #b71c1c;
+  --gold: #c79b4b;
+  --glass: rgba(255,255,255,0.03);
+}
+
+/* Light mode */
+html[data-theme="light"] {
+  --bg: #ffffff;
+  --panel: #f5f5f5;
+  --card: #e8e8e8;
+  --text: #1a1a1a;
+  --muted: #666666;
+  --accent: #8B0000;
+  --accent-2: #b71c1c;
+  --gold: #c79b4b;
+  --glass: rgba(0,0,0,0.03);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:focus {
+  outline: 3px solid rgba(139,0,0,0.15);
+  outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: var(--radius);
+}
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  left: 18px;
+  top: 18px;
+  width: auto;
+  height: auto;
+  background: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  z-index: 9999;
+}
+
+/* Preloader */
+.preloader {
+  position: fixed;
+  inset: 0;
+  background: #0f1112;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1400;
+  transition: opacity .5s ease, visibility .5s ease;
+}
+
+.preloader.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader .logo {
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  background: linear-gradient(180deg, rgba(15,17,18,0.98), rgba(15,17,18,0.95));
+  border-bottom: 3px solid var(--accent);
+}
+
+.nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.brand img:hover {
+  transform: scale(1.05);
+}
+
+.brand h1 {
+  font-family: 'Oswald', sans-serif;
+  color: #fff;
+  font-size: 1.05rem;
+  margin: 0;
+  line-height: 1;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+nav ul#navlist {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: .95rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover, nav a:focus {
+  background: rgba(255,255,255,0.04);
+  transform: translateY(-2px);
+}
+
+.hamburger {
+  display: none;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #fff;
+  margin: 4px 0;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.hamburger[aria-expanded="true"] span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger[aria-expanded="true"] span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease, border-color 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: rgba(255,255,255,0.3);
+}
+
+.theme-toggle i {
+  font-size: 16px;
+}
+
+.mobile-nav {
+  display: none;
+  position: absolute;
+  top: 72px;
+  right: 18px;
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.45);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.mobile-nav[aria-hidden="false"] {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-nav a {
+  display: block;
+  padding: 10px;
+  border-radius: 8px;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.mobile-nav a:hover {
+  transform: translateX(5px);
+  background: rgba(255,255,255,0.04);
+}
+
+/* Hero */
+#home {
+  min-height: 72vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(139,0,0,0.12) 0%, rgba(183,28,28,0.06) 35%, rgba(199,155,75,0.02) 100%);
+}
+
+.hero-shell {
+  position: relative;
+  z-index: 2;
+  padding: 48px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  justify-content: space-between;
+}
+
+.hero-copy {
+  max-width: 720px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-weight: 700;
+  font-size: .85rem;
+}
+
+.hero-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(28px, 6vw, 44px);
+  margin: 14px 0;
+  color: #fff;
+  line-height: 1;
+  text-shadow: 0 4px 12px rgba(0,0,0,.6);
+}
+
+.hero-lead {
+  color: #f1f1f1;
+  margin-bottom: 18px;
+}
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-alt {
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.12);
+  color: #fff;
+}
+
+.btn-alt:hover {
+  border-color: rgba(255,255,255,0.3);
+}
+
+.hero-visual {
+  width: 360px;
+  max-width: 40%;
+  min-width: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(0,0,0,.4);
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Sections */
+section:not(#home) {
+  padding: 56px 0;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+section:not(#home).visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.section-head {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.section-head h3 {
+  font-family: 'Oswald', sans-serif;
+  margin: 0;
+  font-size: 1.6rem;
+  color: var(--panel);
+  border-left: 6px solid var(--accent);
+  padding-left: 14px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+}
+
+.grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid.cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+  background: #12181a;
+  color: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.35);
+  transition: transform 0.4s ease-out;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h4 {
+  font-family: 'Oswald', sans-serif;
+  margin: 0 0 8px;
+  color: var(--gold);
+}
+
+/* Instructors */
+.instructor {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.instructor img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.instructor img:hover {
+  transform: scale(1.05);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+  padding: 18px;
+  border-radius: 10px;
+  background: var(--glass);
+  color: #fff;
+  transition: transform 0.4s ease;
+}
+
+.stat-item:hover {
+  transform: scale(1.05);
+}
+
+.stat-item h4 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  margin: 0;
+  color: var(--gold);
+}
+
+/* Location Finder */
+.location-finder {
+  background: linear-gradient(135deg, #555, #444);
+  color: #eee;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.location-finder h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.location-finder p {
+  margin: 0 0 20px 0;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.location-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: flex-start;
+  max-height: 400px;
+  overflow-y: auto;
+  padding: 10px 0;
+  scroll-behavior: smooth;
+}
+
+.location-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 12px;
+  background: #666;
+  color: #fff;
+  border: 2px solid #777;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.location-btn:hover, .location-btn.active {
+  background: #888;
+  color: #222;
+  border-color: #999;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* Dojo List in Contact */
+.dojo-list-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.dojo-item-contact {
+  background: rgba(255,255,255,0.08);
+  padding: 16px;
+  border-radius: 10px;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: none;
+  opacity: 0;
+  max-height: 0;
+}
+
+.dojo-item-contact.selected {
+  display: block;
+  opacity: 1;
+  max-height: 500px;
+}
+
+.dojo-name-contact {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.dojo-address-contact {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.7);
+  align-items: center;
+  justify-content: center;
+  z-index: 1300;
+  transition: opacity 0.4s ease-out;
+}
+
+.modal .sheet {
+  max-width: 720px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: var(--card);
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: transform 0.4s ease-out, opacity 0.4s ease-out;
+}
+
+.modal.active {
+  display: flex;
+}
+
+.modal.active .sheet {
+  transform: scale(1);
+  opacity: 1;
+}
+
+/* FAB & Top Button */
+.fab-container {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 999;
+}
+
+.fab {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,.4);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.fab:hover {
+  transform: scale(1.1);
+}
+
+.fab-menu {
+  position: absolute;
+  right: 0;
+  bottom: 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+}
+
+.fab-menu.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fab-menu a {
+  background: var(--panel);
+  color: #fff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.fab-menu a:hover {
+  transform: translateX(5px);
+}
+
+#topBtn {
+  position: fixed;
+  right: 18px;
+  bottom: 96px;
+  background: var(--gold);
+  color: #111;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: none;
+  cursor: pointer;
+  z-index: 999;
+  transition: opacity 0.4s ease;
+}
+
+#topBtn.visible {
+  display: block;
+  opacity: 1;
+}
+
+/* Footer */
+footer {
+  background: #000000;
+  color: #ffffff;
+  padding: 40px 18px;
+  border-top: 3px solid var(--accent);
+}
+
+/* Keep footer black in light theme too */
+html[data-theme="light"] footer {
+  background: #000000;
+  color: #ffffff;
+  border-top: 3px solid var(--accent);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: var(--maxw);
+  margin: 0 auto;
+}
+
+.footer a {
+  color: var(--muted);
+  transition: color 0.3s ease;
+}
+
+html[data-theme="light"] .footer a {
+  color: #333333;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+html[data-theme="light"] .footer a:hover {
+  color: var(--accent);
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.socials a {
+  transition: transform 0.3s ease;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  nav ul#navlist {
+    display: none;
+  }
+
+  .hamburger {
+    display: inline-block;
+  }
+
+  .mobile-nav {
+    display: block;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero-visual {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .grid.cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .location-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  #home {
+    min-height: 78vh;
+  }
+
+  .grid.cols-3, .grid.cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .instructor img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .location-finder {
+    padding: 20px;
+  }
+
+  .location-btn {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}
+  </style>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsActivityLocation",
+      "name": "Champion Shotokan Karate Indian Association",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No.148, Shanthi Nilaya, 5th Cross",
+        "addressLocality": "Whitefield",
+        "addressRegion": "Bangalore",
+        "postalCode": "560066",
+        "addressCountry": "IN"
+      },
+      "telephone": "+919611693004",
+      "email": "Senseisatvik@gmail.com",
+      "url": "https://shotokankarate.in",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Wednesday", "Thursday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#maincontent">Skip to content</a>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite">
+    <div class="logo">CSKIA</div>
+  </div>
+  <!-- Header -->
+  <header role="banner">
+    <div class="nav-row container" role="navigation" aria-label="Main navigation">
+      <div class="brand">
+        <a href="index.html" aria-label="Homepage">
+          <img src="img cskia/cskia-logo.jpg" alt="CSKIA logo" loading="lazy" onerror="this.src='https://via.placeholder.com/48'" />
+        </a>
+        <h1>Champion Shotokan Karate<br><small style="font-size:.6rem;color:#f1f1f1;opacity:.85">Indian Association</small></h1>
+      </div>
+      <nav>
+        <ul id="navlist" role="menubar" aria-label="Primary">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#upcoming-events">upcoming events</a></li>
+          <li><a href="#instructors">Instructors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <ul id="navlist-mobile" role="menubar" aria-label="Mobile navigation">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#upcoming-events">upcoming events</a></li>
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="GALLERY.html">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+  <!-- Floating Actions -->
+  <div class="fab-container" aria-hidden="false">
+    <div class="fab" id="fab" title="Quick actions" aria-expanded="false"><i class="fas fa-plus"></i></div>
+    <div class="fab-menu" id="fabMenu">
+      <a href="tel:+919611693004"><i class="fas fa-phone"></i> Call</a>
+      <a href="mailto:Senseisatvik@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+      <a href="#upcoming-events"><i class="fas fa-user-plus"></i> Enroll</a>
+    </div>
+  </div>
+  <button id="topBtn" aria-label="Back to top" title="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <!-- Main -->
+  <main id="maincontent">
+    <!-- Hero -->
+    <section id="home" aria-label="Hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shell container">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <h2 class="hero-title">Champion Shotokan Karate Indian Association</h2>
+            <p class="hero-lead muted">Traditional Shotokan training with a modern, safety-first approach. Join classes in Whitefield, Bangalore — programs for kids and adults led by certified instructors.</p>
+            <div class="cta-row">
+              <a class="btn" href="#upcoming-events">View upcoming events</a>
+              <a class="btn btn-alt" href="mailto:Senseisatvik@gmail.com">Contact</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <!-- optional image -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About -->
+    <section id="about" class="container" aria-label="About">
+      <div class="section-head"><h3>About CSKIA</h3></div>
+      <p class="muted">A Professional Karate Club in Bangalore, Champion Shotokan Karate Indian Association (CSKIA) preserves traditional Shotokan karate with modern coaching techniques, emphasizing kata, kumite, and character development for all ages.</p>
+    </section>
+    <!-- Upcoming Events -->
+    <section id="upcoming-events" class="container" aria-label="Upcoming Events">
+      <div class="section-head"><h3>upcoming events</h3></div>
+      <div class="grid cols-3">
+        <article class="card" aria-labelledby="prog1">
+          <h4 id="prog1">7th Shimoga International Karate Championships -2025</h4>
+          <p><strong>Schedule:</strong>  august</p>
+          <a class="btn" href="tel:+919611693004">Enroll</a>
+        </article>
+        <article class="card" aria-labelledby="prog2">
+          <h4 id="prog2">6th champions cup-2027</h4>
+          <p><strong>Schedule:</strong>  january</p>
+          <a class="btn" href="tel:+919611693004">Enroll</a>
+        </article>
+        <article class="card" aria-labelledby="prog3">
+          <h4 id="prog3">3nd udupi international karate championship-2025</h4>
+          <p><strong>Schedule:</strong> december</p>
+          <a class="btn" href="tel:+919611693004">Enroll</a>
+        </article>
+      </div>
+    </section>
+    <!-- Instructors -->
+    <section id="instructors" class="container" aria-label="Instructors">
+      <div class="section-head"><h3>Instructors</h3></div>
+      <p class="muted">Our certified instructors combine traditional CSKIA training with modern teaching methods.</p>
+      <div class="grid cols-3">
+        <div class="card instructor">
+          <img src="https://images.unsplash.com/photo-1601821763608-50e4b0fb0d6c?auto=format&fit=crop&w=80&q=60" alt="Shihan Satvik M Rao" loading="lazy" onerror="this.src='https://via.placeholder.com/80'" />
+          <div>
+            <h5>Shihan Satvik M Rao — 5th Dan</h5>
+            <p class="muted"> CHAIRMAN - Sports Commission of Karate-do Association of Karnataka, a Member of the Sports Commission for the Karate India Organisation (KIO) and a great mentor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Training Video -->
+    <section id="training" class="container" aria-label="Training">
+      <div class="section-head"><h3>Training</h3></div>
+      <p class="muted">Practice at home with our guided video lessons.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h4>Kata 8 — Tekki Shodan</h4>
+          <div style="border-radius:10px;overflow:hidden">
+            <iframe width="100%" height="320" src="https://www.youtube-nocookie.com/embed/ZErnLlRWsbk?controls=1&modestbranding=1" title="Tekki Shodan Kata Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="muted" style="margin-top:10px">Master the foundational horse-riding stance and powerful close-range techniques.</p>
+        </div>
+        <div class="card">
+          <h4>Challenge 9</h4>
+          <div style="border-radius:10px;overflow:hidden">
+            <iframe width="100%" height="320" src="https://www.youtube-nocookie.com/embed/Ckok6vMQmM8?controls=1&modestbranding=1" title="CHALLENGE 9" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <p class="muted" style="margin-top:10px">Push your limits with this high-intensity karate fitness challenge.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Link -->
+    <section id="gallery-link" class="container" aria-label="Gallery Link" style="text-align: center;">
+      <div class="section-head"><h3>Gallery</h3></div>
+      <p class="muted">View our training sessions, events, and community moments.</p>
+      <a class="btn" href="GALLERY.html" style="display: inline-block; background: linear-gradient(135deg, var(--accent), #C79B4B); color: #fff; padding: 14px 40px; border-radius: 8px; font-weight: 600; transition: all 0.3s ease; text-decoration: none;">Go to Gallery</a>
+    </section>
+    <!-- Stats -->
+    <section id="stats" class="container" aria-label="Stats">
+      <div class="section-head"><h3>Our Impact</h3></div>
+      <div class="stats">
+        <div class="stat-item">
+          <h4 class="counter" data-target="10000">0</h4>
+          <p class="muted">Students Trained</p>
+        </div>
+        <div class="stat-item">
+          <h4 class="counter" data-target="17">0</h4>
+          <p class="muted">Years Active</p>
+        </div>
+        <div class="stat-item">
+          <h4 class="counter" data-target="100">0</h4>
+          <p class="muted">Community upcoming events</p>
+        </div>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section id="contact" class="container" aria-label="Contact">
+      <div class="section-head"><h3>Contact & Location</h3></div>
+      <div class="location-finder">
+        <h4>Our Dojos</h4>
+        <p>Select a dojo below to view its details and schedule.</p>
+        <div class="location-buttons">
+          <button class="location-btn active" id="btn-padmanabhanagar">
+            <i class="fas fa-map-marker-alt"></i> padmanabhanagar
+          </button>
+          <button class="location-btn" id="btn-krpuram">
+            <i class="fas fa-map-marker-alt"></i> kr puram 
+          </button>
+          <button class="location-btn" id="btn-girinagar">
+            <i class="fas fa-map-marker-alt"></i> Girinagar
+          </button>
+          <button class="location-btn" id="btn-kanakpura">
+            <i class="fas fa-map-marker-alt"></i> Kanakpura Road
+          </button>
+          <button class="location-btn" id="btn-bidadi">
+            <i class="fas fa-map-marker-alt"></i> Bidadi
+          </button>
+          <button class="location-btn" id="btn-yeshwantpur">
+            <i class="fas fa-map-marker-alt"></i> Yeshwantpur
+          </button>
+          <button class="location-btn" id="btn-nandinilayout">
+            <i class="fas fa-map-marker-alt"></i> Nandini Layout
+          </button>
+          <button class="location-btn" id="btn-kumarswamylayout">
+            <i class="fas fa-map-marker-alt"></i> Kumarswamy Layout
+          </button>
+        </div>
+      </div>
+      <div class="card">
+        <div id="selectedDojoInfo" class="selected-dojo-info">
+          <strong id="dojoTitle" style="font-size: 1.3rem; display: block; margin-bottom: 8px;">Homo Dojo</strong>
+          <span id="dojoAddress" class="muted">No.148, Shanthi Nilaya, 5th Cross, Whitefield, Bangalore 560066</span>
+        </div>
+        <h4 style="margin-top: 24px; margin-bottom: 8px;">Dojo Locations</h4>
+        <p class="muted">We currently have training centers at the following locations:</p>
+        <div class="dojo-list-contact" id="dojoListContainer">
+          <!-- Filled by JavaScript -->
+        </div>
+      </div>
+      <div class="grid " style="margin-top: 24px;">
+        <div class="card">
+          <h4>Get in Touch</h4>
+          <p class="muted">Contact us to enroll or inquire about classes.</p>
+          <p><strong>Phone:</strong> <a href="tel:+919611693004">+91 96116 93004</a></p>
+          <p><strong>Email:</strong> <a href="mailto:Senseisatvik@gmail.com">Senseisatvik@gmail.com</a></p>
+          <a class="btn" id="openSchedule" href="#">View Schedule</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Schedule Modal -->
+  <div class="modal" id="scheduleModal" aria-hidden="true">
+    <div class="sheet">
+      <button id="closeSchedule" aria-label="Close schedule" style="float:right;background:transparent;border:none;color:#fff;font-size:24px;cursor:pointer;padding:0;margin:0"><i class="fas fa-times"></i></button>
+      <h3 style="margin-top:0">Class Schedule</h3>
+      <div id="scheduleTableContainer">
+        <table style="width:100%;border-collapse:collapse">
+          <thead>
+            <tr style="background:var(--accent);color:#fff">
+              <th style="padding:12px;text-align:left">Class</th>
+              <th style="padding:12px;text-align:left">Day</th>
+              <th style="padding:12px;text-align:left">Time</th>
+              <th style="padding:12px;text-align:left">Location</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody">
+            <!-- Filled by JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <div class="footer-grid container">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="img cskia/cskia-logo.jpg" alt="CSKIA logo" style="width:120px" loading="lazy" onerror="this.src='https://via.placeholder.com/120'" /></a>
+        <p class="muted">Champion Shotokan Karate Indian Association — training and community upcoming events in Bangalore. Contact: <a href="tel:+919611693004">+91 96116 93004</a></p>
+      </div>
+      <div>
+        <h4 style="color:#fff;margin-top:0">Quick Links</h4>
+        <ul style="list-style:none;padding:0;margin:0">
+          <li><a href="#upcoming-events"><i class="fas fa-caret-right"></i> upcoming events</a></li>
+          <li><a href="#instructors"><i class="fas fa-caret-right"></i> Instructors</a></li>
+          <li><a href="#training"><i class="fas fa-caret-right"></i> Training</a></li>
+          <li><a href="GALLERY.html"><i class="fas fa-caret-right"></i> Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="color:#fff;margin-top:0">Connect With Us</h4>
+        <div class="socials">
+          <a href="https://facebook.com/cskiaindia" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com/cskiaindia" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://youtube.com/cskiaindia" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width:var(--maxw);margin:18px auto 0;padding:0 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+      <small style="color:var(--muted)">© 2025 Champion Shotokan Karate Indian Association. All Rights Reserved. made by prathik. <a href="/privacy" class="muted">Privacy Policy</a></small>
+    </div>
+  </footer>
+
+  <!-- All JavaScript embedded -->
+  <script>
+// Dojo configuration data - ALL LOCATIONS
+const DOJOS = [
+  {
+    id: 'homudojo',
+    name: 'Homo Dojo',
+    address: 'No.148, Shanthi Nilaya, 5th Cross, Whitefield, Bangalore 560066',
+    schedule: [
+      { className: 'Beginner Class', day: 'Wednesday', time: '4:30 PM - 5:30 PM' },
+      { className: 'Advanced Training', day: 'Thursday', time: '4:30 PM - 5:30 PM' },
+      { className: 'Kids Program', day: 'Saturday', time: '10:00 AM - 11:00 AM' }
+    ]
+  },
+  {
+    id: 'silveroak',
+    name: 'Silver Oak',
+    address: 'Varthur Main Rd, Silver Springs Layout, Munnekollal, Marathahalli, Bengaluru, Karnataka 560037',
+    schedule: [
+      { className: 'Beginner Class', day: 'Tuesday', time: '6:00 PM - 7:00 PM' },
+      { className: 'Kids Program', day: 'Friday', time: '5:00 PM - 6:00 PM' },
+      { className: 'Advanced Training', day: 'Sunday', time: '9:00 AM - 10:00 AM' }
+    ]
+  },
+  {
+    id: 'girinagar',
+    name: 'Girinagar',
+    address: 'Girinagar, Bangalore',
+    schedule: []
+  },
+  {
+    id: 'kanakpura',
+    name: 'Kanakpura Road',
+    address: 'Kanakpura Road, Bangalore',
+    schedule: []
+  },
+  {
+    id: 'bidadi',
+    name: 'Bidadi',
+    address: 'Bidadi, Bangalore',
+    schedule: []
+  },
+  {
+    id: 'yeshwantpur',
+    name: 'Yeshwantpur',
+    address: 'Yeshwantpur, Bangalore',
+    schedule: []
+  },
+  {
+    id: 'nandinilayout',
+    name: 'Nandini Layout',
+    address: 'Nandini Layout, Bangalore',
+    schedule: []
+  },
+  {
+    id: 'kumarswamylayout',
+    name: 'Kumarswamy Layout',
+    address: 'Kumarswamy Layout, Bangalore',
+    schedule: []
+  }
+];
+
+// Global state
+let selectedDojo = null;
+
+// Dojo selection and UI updates
+function selectDojo(dojo) {
+  selectedDojo = dojo;
+  document.getElementById('dojoTitle').textContent = dojo.name;
+  document.getElementById('dojoAddress').textContent = dojo.address;
+
+  // Update selected style on list items
+  document.querySelectorAll('.dojo-item-contact').forEach(item => item.classList.remove('selected'));
+  const index = DOJOS.indexOf(dojo);
+  document.querySelectorAll('.dojo-item-contact')[index].classList.add('selected');
+
+  // Update active button
+  document.querySelectorAll('.location-btn').forEach(btn => btn.classList.remove('active'));
+  document.getElementById(`btn-${dojo.id}`).classList.add('active');
+}
+
+// Update schedule table in modal
+function updateSchedule() {
+  const tbody = document.getElementById('scheduleBody');
+  tbody.innerHTML = '';
+  if (selectedDojo.schedule.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="4" style="padding:12px;text-align:center">Schedule coming soon</td></tr>';
+  } else {
+    selectedDojo.schedule.forEach(c => {
+      const row = tbody.insertRow();
+      row.innerHTML = `
+        <td style="padding:12px">${c.className}</td>
+        <td style="padding:12px">${c.day}</td>
+        <td style="padding:12px">${c.time}</td>
+        <td style="padding:12px"><strong>${selectedDojo.name}</strong></td>
+      `;
+    });
+  }
+}
+
+// Initialize event listeners and functionality
+document.addEventListener('DOMContentLoaded', () => {
+  // Populate dojo list in contact section
+  const dojoListContainer = document.getElementById('dojoListContainer');
+  DOJOS.forEach((dojo, index) => {
+    const dojoItem = document.createElement('div');
+    dojoItem.className = `dojo-item-contact ${index === 0 ? 'selected' : ''}`;
+    dojoItem.dataset.index = index;
+    dojoItem.innerHTML = `
+      <div class="dojo-name-contact">${dojo.name}</div>
+      <div class="dojo-address-contact">${dojo.address}</div>
+    `;
+    dojoItem.addEventListener('click', () => selectDojo(dojo));
+    dojoListContainer.appendChild(dojoItem);
+  });
+
+  // Dojo selection buttons
+  DOJOS.forEach(dojo => {
+    const btn = document.getElementById(`btn-${dojo.id}`);
+    if (btn) {
+      btn.addEventListener('click', () => selectDojo(dojo));
+    }
+  });
+
+  // Schedule modal
+  document.getElementById('openSchedule').addEventListener('click', e => {
+    e.preventDefault();
+    updateSchedule();
+    document.getElementById('scheduleModal').classList.add('active');
+  });
+  document.getElementById('closeSchedule').addEventListener('click', () => {
+    document.getElementById('scheduleModal').classList.remove('active');
+  });
+
+  // Close modal on background click
+  document.querySelectorAll('.modal').forEach(m => {
+    m.addEventListener('click', e => {
+      if (e.target === m) m.classList.remove('active');
+    });
+  });
+
+  // Preloader
+  const preloader = document.getElementById('preloader');
+  window.addEventListener('load', () => {
+    setTimeout(() => preloader.classList.add('hidden'), 400);
+  });
+
+  // Mobile menu toggle
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+    hamburger.setAttribute('aria-expanded', !expanded);
+    mobileNav.setAttribute('aria-hidden', expanded);
+  });
+
+  // FAB menu toggle
+  const fab = document.getElementById('fab');
+  const fabMenu = document.getElementById('fabMenu');
+  fab.addEventListener('click', () => {
+    const expanded = fab.getAttribute('aria-expanded') === 'true';
+    fab.setAttribute('aria-expanded', !expanded);
+    fabMenu.classList.toggle('active', !expanded);
+  });
+
+  // Back to top button & section fade-in
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', () => {
+    topBtn.classList.toggle('visible', window.scrollY > 320);
+    document.querySelectorAll('section:not(#home)').forEach(sec => {
+      if (sec.getBoundingClientRect().top < window.innerHeight * 0.8) {
+        sec.classList.add('visible');
+      }
+    });
+  });
+  topBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  const animateCounter = (el, duration = 2000) => {
+    const target = +el.dataset.target;
+    let current = 0;
+    const start = performance.now();
+    const tick = now => {
+      const progress = Math.min((now - start) / duration, 1);
+      current = Math.floor(progress * target);
+      el.textContent = current;
+      if (progress < 1) {
+        requestAnimationFrame(tick);
+      } else {
+        el.textContent = target;
+      }
+    };
+    requestAnimationFrame(tick);
+  };
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        counters.forEach(c => animateCounter(c, 2500));
+        observer.disconnect();
+      }
+    });
+  }, { threshold: 0.5 });
+
+  if (counters.length) {
+    observer.observe(document.getElementById('stats'));
+  }
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      if (href.length > 1 && href.startsWith('#')) {
+        e.preventDefault();
+        document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+        if (mobileNav && hamburger) {
+          mobileNav.setAttribute('aria-hidden', 'true');
+          hamburger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+  });
+
+  // Escape key to close modals/menus
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal.active').forEach(m => m.classList.remove('active'));
+      if (mobileNav && hamburger) {
+        mobileNav.setAttribute('aria-hidden', 'true');
+        hamburger.setAttribute('aria-expanded', 'false');
+      }
+      if (fab && fabMenu) {
+        fabMenu.classList.remove('active');
+        fab.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+
+  // Initial dojo selection
+  selectDojo(DOJOS[0]);
+});
+  </script>
+</body>
+</html>
